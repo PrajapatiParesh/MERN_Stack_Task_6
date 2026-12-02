@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    max-height: 100vh;
+}
+
+.container
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.imgContainer{
+    flex-basis: 45%;
+    height: 70vh;
+}
+
+
+.formContainer{
+    flex-basis: 45%;
+    padding: 2% 5%;
+    background-color: #eefaff;
+    height: 70vh;
+}
+
+.laundryImg
+{
+    object-fit: fill;
+    display: block;
+    width: 100%;
+    height: 100%;
+    background-color: #1cade6;
+}
+
+.formHeading{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #2c2d2e;
+    font-weight: bolder;
+}
+
+.formHeading>h4{
+    font-weight: normal;
+    color: #747a7f;
+}
+
+.forgotPassword{
+    text-align: right;
+}
+.forgotPassword>a{
+    text-decoration: none;
+    color: #2c2d2e;;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    row-gap: 35px;
+}
+
+label{
+    color: #747a7f;
+}
+
+input{
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0px;
+    border-radius: 5px;
+    box-shadow: #1cade6;
+    border: 1px solid;
+}
+
+button{
+    width: 100%;
+    height: 50px;
+    padding: 10px;
+    background-color: #1cade6;
+    border: 0px;
+    border-radius: 5px;
+    color: white;
+}
+
+.register{
+    text-align: center;    
+    color: #2c2d2e;
+}
+
+.register a{
+    text-decoration: none;
+    color: #1cade6;
+}
